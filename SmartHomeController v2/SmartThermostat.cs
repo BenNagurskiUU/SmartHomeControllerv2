@@ -9,7 +9,7 @@ namespace SmartHomeController
     public class SmartThermostat
     {
 
-        // Private fields
+        // Private fields 
         private double currentTemperature;
         private double targetTemperature;
 
